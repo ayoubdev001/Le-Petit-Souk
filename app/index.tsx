@@ -1,13 +1,11 @@
 import { View } from "react-native";
-import  Header  from "../app-example/components/header";
-import Content from  "../app-example/components/content"
+import Home from "../src/pages/home"
 
 export default function Index() {
   return (
     <View style= {{ flex: 1, backgroundColor:"#FFF983"}} >
-
-      <Header />
-      <Content />
+       
+      <Home/>
      
     </View>
   );
