@@ -1,14 +1,15 @@
 import Header from "../components/header"
 import Content from  "../components/content"
-import { View } from "react-native"
+import { ScrollView, } from "react-native"
+import { Stack, } from "expo-router";
 
 export default function Home (){
      return(
-     <View>
-
+     <ScrollView>
+        <Stack.Screen options={{ headerShown: false }} />
         <Header/>
         <Content/>
 
-     </View>
+     </ScrollView>
      )
 }

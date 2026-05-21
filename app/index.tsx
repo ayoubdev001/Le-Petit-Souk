@@ -6,7 +6,7 @@ export default function Index() {
     <View style= {{ flex: 1, backgroundColor:"#FFF983"}} >
        
       <Home/>
-     
+      
     </View>
   );
 }
